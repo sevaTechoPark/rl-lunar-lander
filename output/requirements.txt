@@ -1,0 +1,9 @@
+gymnasium==1.2.3
+numpy==2.0.2
+torch==2.9.0+cpu
+torchao==0.10.0
+torchaudio==2.9.0+cpu
+torchdata==0.11.0
+torchsummary==1.5.1
+torchtune==0.6.1
+torchvision==0.24.0+cpu
